@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-12",
+  "commit": "b94a1fc",
+  "dataset": "evals/dataset/tickets.jsonl",
+  "cases": 50,
+  "adapter": "keyword-rules@1",
+  "overall": {
+    "schema_validity": 1.0,
+    "category_accuracy": 0.8,
+    "priority_accuracy": 0.66,
+    "cases": 50
+  },
+  "tune": {
+    "schema_validity": 1.0,
+    "category_accuracy": 0.8,
+    "priority_accuracy": 0.675,
+    "cases": 40
+  },
+  "holdout": {
+    "schema_validity": 1.0,
+    "category_accuracy": 0.8,
+    "priority_accuracy": 0.6,
+    "cases": 10
+  },
+  "failures": [
+    {
+      "id": "t002",
+      "expected": {
+        "category": "bug",
+        "priority": "medium"
+      },
+      "got": {
+        "category": "how_to",
+        "priority": "low"
+      }
+    },
+    {
+      "id": "t009",
+      "expected": {
+        "category": "feature_request",
+        "priority": "low"
+      },
+      "got": {
+        "category": "billing",
+        "priority": "medium"
+      }
+    },
+    {
+      "id": "t011",
+      "expected": {
+        "category": "billing",
+        "priority": "low"
+      },
+      "got": {
+        "category": "how_to",
+        "priority": "low"
+      }
+    },
+    {
+      "id": "t012",
+      "expected": {
+        "category": "bug",
+        "priority": "medium"
+      },
+      "got": {
+        "category": "how_to",
+        "priority": "low"
+      }
+    },
+    {
+      "id": "t013",
+      "expected": {
+        "category": "account_access",
+        "priority": "high"
+      },
+      "got": {
+        "category": "account_access",
+        "priority": "urgent"
+      }
+    },
+    {
+      "id": "t015",
+      "expected": {
+        "category": "feature_request",
+        "priority": "low"
+      },
+      "got": {
+        "category": "feature_request",
+        "priority": "high"
+      }
+    },
+    {
+      "id": "t017",
+      "expected": {
+        "category": "bug",
+        "priority": "medium"
+      },
+      "got": {
+        "category": "bug",
+        "priority": "high"
+      }
+    },
+    {
+      "id": "t022",
+      "expected": {
+        "category": "bug",
+        "priority": "low"
+      },
+      "got": {
+        "category": "billing",
+        "priority": "medium"
+      }
+    },
+    {
+      "id": "t023",
+      "expected": {
+        "category": "how_to",
+        "priority": "low"
+      },
+      "got": {
+        "category": "account_access",
+        "priority": "urgent"
+      }
+    },
+    {
+      "id": "t025",
+      "expected": {
+        "category": "bug",
+        "priority": "urgent"
+      },
+      "got": {
+        "category": "how_to",
+        "priority": "urgent"
+      }
+    },
+    {
+      "id": "t026",
+      "expected": {
+        "category": "billing",
+        "priority": "low"
+      },
+      "got": {
+        "category": "billing",
+        "priority": "medium"
+      }
+    },
+    {
+      "id": "t028",
+      "expected": {
+        "category": "bug",
+        "priority": "medium"
+      },
+      "got": {
+        "category": "bug",
+        "priority": "high"
+      }
+    },
+    {
+      "id": "t031",
+      "expected": {
+        "category": "billing",
+        "priority": "low"
+      },
+      "got": {
+        "category": "billing",
+        "priority": "medium"
+      }
+    },
+    {
+      "id": "t035",
+      "expected": {
+        "category": "how_to",
+        "priority": "low"
+      },
+      "got": {
+        "category": "billing",
+        "priority": "high"
+      }
+    },
+    {
+      "id": "t037",
+      "expected": {
+        "category": "bug",
+        "priority": "medium"
+      },
+      "got": {
+        "category": "account_access",
+        "priority": "medium"
+      }
+    },
+    {
+      "id": "t040",
+      "expected": {
+        "category": "billing",
+        "priority": "medium"
+      },
+      "got": {
+        "category": "billing",
+        "priority": "high"
+      }
+    },
+    {
+      "id": "t043",
+      "expected": {
+        "category": "billing",
+        "priority": "low"
+      },
+      "got": {
+        "category": "billing",
+        "priority": "medium"
+      }
+    },
+    {
+      "id": "t045",
+      "expected": {
+        "category": "how_to",
+        "priority": "low"
+      },
+      "got": {
+        "category": "how_to",
+        "priority": "high"
+      }
+    },
+    {
+      "id": "t047",
+      "expected": {
+        "category": "billing",
+        "priority": "low"
+      },
+      "got": {
+        "category": "billing",
+        "priority": "medium"
+      }
+    },
+    {
+      "id": "t048",
+      "expected": {
+        "category": "feature_request",
+        "priority": "low"
+      },
+      "got": {
+        "category": "billing",
+        "priority": "medium"
+      }
+    }
+  ]
+}
